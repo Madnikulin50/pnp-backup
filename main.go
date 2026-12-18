@@ -14,8 +14,8 @@ import (
 	"github.com/go-chi/chi/v5"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
-	"github.com/madnikulin50/lowcode/agents/backup/agent"
-	"github.com/madnikulin50/lowcode/agents/sdk"
+	"github.com/madnikulin50/pnp-backup/agent"
+	"github.com/madnikulin50/pnp-agent-sdk"
 )
 
 func main() {

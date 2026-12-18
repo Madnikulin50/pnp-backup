@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/madnikulin50/lowcode/agents/sdk"
+	"github.com/madnikulin50/pnp-agent-sdk"
 )
 
 func (st *JobStatus) Envelope(kind sdk.EventKind) *sdk.Envelope {

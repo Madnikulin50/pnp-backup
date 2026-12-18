@@ -1,6 +1,6 @@
 package agent
 
-import "github.com/madnikulin50/lowcode/agents/sdk"
+import "github.com/madnikulin50/pnp-agent-sdk"
 
 func field(key, widget, label string, extra ...func(*sdk.Field)) sdk.Field {
 	out := sdk.Field{Key: key, Widget: widget, Label: label}

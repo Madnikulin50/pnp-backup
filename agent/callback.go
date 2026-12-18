@@ -1,7 +1,7 @@
 package agent
 
 import (
-	"github.com/madnikulin50/lowcode/agents/sdk"
+	"github.com/madnikulin50/pnp-agent-sdk"
 )
 
 func (a *Agent) notifyCallback(st *JobStatus, kind string) {

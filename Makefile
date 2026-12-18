@@ -1,7 +1,7 @@
 AGENT := backup
 BIN   := backup-agent
 
-include ../Makefile.inc
+include Makefile.inc
 
 .PHONY: minio-up minio-down
 
