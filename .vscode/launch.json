@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug backup",
+      "type": "go",
+      "request": "launch",
+      "mode": "debug",
+      "program": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.env",
+      "args": [
+        "--listen=:8087",
+        "--public-url=http://localhost:8087",
+        "--api=${env:LOWCODE_API}"
+      ]
+    }
+  ]
+}

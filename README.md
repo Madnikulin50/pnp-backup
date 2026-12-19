@@ -4,6 +4,14 @@
 
 Образ: `docker.io/madnikulin50/pnp-backup:<tag>` (имя не меняется при переезде из монорепы).
 
+## Отладка в IDE
+
+Готовые конфигурации в репозитории: GoLand — `.run/backup.run.xml` (откройте каталог репозитория как проект, запустите «backup (debug)»), VSCode — `.vscode/launch.json` (F5, delve).
+
+1. Скопируйте `.env.example` в `.env` (в git не попадает) и заполните: `AGENT_SHARED_SECRET`/`TOKEN` — из `.env` нужного стенда (`docker-conf/<стенд>/.env` монорепы), `LOWCODE_API` — origin платформы: GoLand `http://localhost:3333` или стенды test9 `:28083`, test11 `:28084`, test13 `:28088`, test14 `:28089`.
+2. Запускайте под отладчиком — env подхватывается из `.env` (VSCode) или из конфигурации (GoLand).
+3. Отладка с правкой SDK: временный `replace github.com/madnikulin50/pnp-agent-sdk => ../pnp-agent-sdk` в `go.mod` (не коммитить; CI проверяет отсутствие replace).
+
 ## Сборка и тесты
 
 Требуется Go 1.25 и Docker.

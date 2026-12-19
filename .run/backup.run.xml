@@ -1,0 +1,20 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="backup (debug)" type="GoApplicationRunConfiguration" factoryName="Go Application">
+    <module name="pnp-backup" />
+    <working_directory value="$PROJECT_DIR$" />
+    <parameters value="--listen=:8087 --public-url=http://localhost:8087 --api=$LOWCODE_API$" />
+    <envs>
+    <env name="LOWCODE_API" value="http://localhost:3333" />
+    <env name="AGENT_SHARED_SECRET" value="" />
+    <env name="TOKEN" value="" />
+    <env name="MINIO_ENDPOINT" value="127.0.0.1:9000" />
+    <env name="MINIO_ACCESS_KEY" value="minioadmin" />
+    <env name="MINIO_SECRET_KEY" value="minioadmin" />
+    <env name="MINIO_BUCKET" value="backups" />
+    </envs>
+    <kind value="PACKAGE" />
+    <package value="github.com/madnikulin50/pnp-backup" />
+    <directory value="$PROJECT_DIR$" />
+    <method v="2" />
+  </configuration>
+</component>
