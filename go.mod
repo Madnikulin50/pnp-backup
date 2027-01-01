@@ -7,7 +7,7 @@ require (
 	github.com/go-chi/chi/v5 v5.3.2
 	github.com/google/uuid v1.6.0
 	github.com/hirochachacha/go-smb2 v1.1.0
-	github.com/madnikulin50/pnp-agent-sdk v1.0.0
+	github.com/madnikulin50/pnp-agent-sdk v1.1.0
 	github.com/minio/minio-go/v7 v7.3.0
 	github.com/pkg/sftp v1.13.7
 	github.com/prometheus/client_golang v1.24.1
